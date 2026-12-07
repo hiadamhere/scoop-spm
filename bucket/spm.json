@@ -1,6 +1,6 @@
 {
   "version": "0.5.0",
-  "description": "Skill and Plugin Manager — install AI-agent skills into every coding agent.",
+  "description": "Install and update AI agent skills from Git catalogs.",
   "homepage": "https://github.com/hiadamhere/spm",
   "license": "MIT",
   "architecture": {
