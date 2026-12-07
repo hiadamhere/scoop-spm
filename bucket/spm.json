@@ -1,12 +1,12 @@
 {
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Install and update AI agent skills from Git catalogs.",
   "homepage": "https://github.com/hiadamhere/spm",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/hiadamhere/spm/releases/download/v0.5.0/spm-0.5.0-win-x64.zip",
-      "hash": "e542bda2b8456061824692caeb57d3916c26327c168806f398b1e23ed9051da0"
+      "url": "https://github.com/hiadamhere/spm/releases/download/v0.5.1/spm-0.5.1-win-x64.zip",
+      "hash": "89af7061b8752a98f9a4763313dade340864c37068912bc7087efca6cc261624"
     }
   },
   "bin": "spm.exe",
