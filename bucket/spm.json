@@ -1,12 +1,12 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Skill and Plugin Manager — install AI-agent skills into every coding agent.",
   "homepage": "https://github.com/hiadamhere/spm",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/hiadamhere/spm/releases/download/v0.4.0/spm-0.4.0-win-x64.zip",
-      "hash": "f5870e96abc027cdf9c3cb013210d97e1b8df7937cb9e7b75b8cbd88497f7a99"
+      "url": "https://github.com/hiadamhere/spm/releases/download/v0.5.0/spm-0.5.0-win-x64.zip",
+      "hash": "e542bda2b8456061824692caeb57d3916c26327c168806f398b1e23ed9051da0"
     }
   },
   "bin": "spm.exe",
